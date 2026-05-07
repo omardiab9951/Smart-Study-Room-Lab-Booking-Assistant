@@ -1,0 +1,11 @@
+room_id,room_name,capacity,projector,pcs,lab,room_type
+R1,Study Room A,4,No,No,No,Study
+R2,Study Room B,6,Yes,No,No,Study
+R3,Meeting Room,10,Yes,No,No,Meeting
+R4,Computer Lab 1,20,Yes,Yes,Yes,Lab
+R5,Computer Lab 2,25,Yes,Yes,Yes,Lab
+R6,Conference Room,15,Yes,No,No,Conference
+R7,Mini Lab,8,Yes,Yes,Yes,Lab
+R8,Quiet Study Room,5,No,No,No,Study
+R9,Seminar Hall,30,Yes,No,No,Hall
+R10,Project Room,12,Yes,Yes,No,Project
