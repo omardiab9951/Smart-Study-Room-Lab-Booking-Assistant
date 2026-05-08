@@ -27,11 +27,16 @@ Manual room booking is slow, error-prone, and often leads to double bookings. Th
 pip install -r requirements.txt
 
 2. Run the Application
+
+```bash
 streamlit run src/app.py
-The app will automatically open in your browser at http://localhost:8501.
+```
 
+The app will automatically open in your browser at `http://localhost:8501`.
 
-📁 Project Structure
+## 📁 Project Structure
+
+```
 SmartStudyRoom/
 ├── data/                  # University room & booking datasets
 │   ├── rooms.xlsx
@@ -40,7 +45,7 @@ SmartStudyRoom/
 │   ├── demand_predictor.pkl
 │   ├── day_encoder.pkl
 │   ├── room_type_encoder.pkl
-│   ── feature_scaler.pkl
+│   └── feature_scaler.pkl
 ├── src/                   # Core application logic
 │   ├── app.py             # Streamlit UI & integration
 │   ├── constraints.py     # Rule validation engine
@@ -48,16 +53,16 @@ SmartStudyRoom/
 │   ├── predictor.py       # Neural network interface
 │   └── train_predictor.py # Model training script
 └── requirements.txt       # Python dependencies
-
-
-🧠 How It Works
-Input: Student enters group size, preferred day, time, duration, and required features.
-Validate: constraints.py checks working hours (9 AM–6 PM), capacity, equipment, and schedule overlaps.
-Solve: solver.py filters rooms using CSP logic and returns valid options.
-Predict: predictor.py loads the trained MLP model to forecast building crowd levels.
-Display: Streamlit shows available rooms, AI predictions with confidence scores, and clear rejection reasons.
-
-
-📄 License
-Academic project for CET251. Free for educational and research use.
 ```
+
+## 🧠 How It Works
+
+1. **Input:** Student enters group size, preferred day, time, duration, and required features.
+2. **Validate:** `constraints.py` checks working hours (9 AM–6 PM), capacity, equipment, and schedule overlaps.
+3. **Solve:** `solver.py` filters rooms using CSP logic and returns valid options.
+4. **Predict:** `predictor.py` loads the trained MLP model to forecast building crowd levels.
+5. **Display:** Streamlit shows available rooms, AI predictions with confidence scores, and clear rejection reasons.
+
+## 📄 License
+
+Academic project for CET251. Free for educational and research use.
